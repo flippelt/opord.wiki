@@ -124,7 +124,7 @@ Em **Adicionar modelo**, ligue **Mapa**. Cada lugar é uma folha: o mapa geral n
 | Legenda | `Clareira oeste · H-30` |
 | Zoom do mapa | O mapa do jogo, mais fechado naquele ponto, à esquerda |
 | Vista de drone | A foto aérea do mesmo ponto, à direita |
-| Localização no grid | `138086` |
+| Localização no grid | `166127` |
 | Azimute após o desembarque | `090 — leste, para o complexo` |
 | Pontos de referência | Clareira, trilha, prédio, via |
 | Observações da região | Luz, vento, o que não cruzar |
