@@ -121,8 +121,12 @@ Em **Adicionar modelo**, ligue **Mapa**. Cada lugar é uma folha: o mapa geral n
 | Campo | Exemplo |
 | --- | --- |
 | Título | `LZ HAWK` |
-| Legenda | `138086 · clareira oeste · aproximação 270 · H-30` |
-| Imagem | O print daquele ponto |
+| Legenda | `Clareira oeste · H-30` |
+| Imagem | O print daquele ponto, no topo, no tamanho da foto |
+| Localização no grid | `138086` |
+| Azimute após o desembarque | `090 — leste, para o complexo` |
+| Pontos de referência | Clareira, trilha, prédio, via |
+| Observações da região | Luz, vento, o que não cruzar |
 
 **Grade por cima** desenha uma grade na foto. Se o print do jogo já veio quadriculado, deixe desligada. Com ela ligada, **Colunas** e **Linhas** definem a malha.
 

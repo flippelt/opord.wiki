@@ -70,7 +70,7 @@ Entra com **+ Página em branco**. Leva faixa, marca d'água, o nome do clã e, 
 
 ## Mapas
 
-Uma folha por lugar. O título e a legenda são os dessa folha, e a imagem é o recorte daquele ponto. A grade por cima é opcional. Sem imagem, a folha fica com o aviso SEM MAPA.
+Uma folha por lugar. A foto fica no topo, no tamanho dela. Embaixo vão o grid, o azimute depois do desembarque, os pontos de referência e as observações da região. A grade por cima da foto é opcional. Sem imagem, a folha fica com o aviso SEM MAPA.
 
 ![Mapa geral da área](images/mapa-ao.jpg)
 
