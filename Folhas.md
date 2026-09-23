@@ -70,7 +70,7 @@ Entra com **+ Página em branco**. Leva faixa, marca d'água, o nome do clã e, 
 
 ## Mapas
 
-Uma folha por lugar. A foto fica no topo, no tamanho dela. Embaixo vão o grid, o azimute depois do desembarque, os pontos de referência e as observações da região. A grade por cima da foto é opcional. Sem imagem, a folha fica com o aviso SEM MAPA.
+Uma folha por lugar. No topo ficam duas imagens, cada uma no tamanho dela: o mapa à esquerda e a foto do drone à direita. Embaixo vão o grid, o azimute depois do desembarque, os pontos de referência e as observações da região. A grade por cima vale só para o mapa.
 
 ![Mapa geral da área](images/mapa-ao.jpg)
 

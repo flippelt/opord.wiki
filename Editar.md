@@ -122,7 +122,8 @@ Em **Adicionar modelo**, ligue **Mapa**. Cada lugar é uma folha: o mapa geral n
 | --- | --- |
 | Título | `LZ HAWK` |
 | Legenda | `Clareira oeste · H-30` |
-| Imagem | O print daquele ponto, no topo, no tamanho da foto |
+| Mapa | O print do mapa do jogo, à esquerda |
+| Foto do drone | A foto aérea do mesmo ponto, à direita |
 | Localização no grid | `138086` |
 | Azimute após o desembarque | `090 — leste, para o complexo` |
 | Pontos de referência | Clareira, trilha, prédio, via |
