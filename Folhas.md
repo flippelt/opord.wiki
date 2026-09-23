@@ -22,7 +22,7 @@ Aviso ao efetivo. Quando o tipo é convocação, a mesma folha leva servidor, mo
 
 ## Ordem
 
-Situação, missão, execução, logística e comando. A segunda folha leva as redes e a assinatura. O patch fica no canto.
+Situação, missão, execução, logística e comando. A segunda folha leva as redes, as regras de engajamento e a assinatura. O patch fica no canto.
 
 ![Primeira página da ordem](images/opord-1.jpg)
 
@@ -50,15 +50,11 @@ Até quatro imagens por folha, com legenda, grid e fonte. Cada placa pode levar 
 
 ![Anexo com as fotos do briefing](images/intel.jpg)
 
-## Linha do tempo, rádio, regras e escalação
+## Linha do tempo e escalação
 
-Essas folhas saem do mesmo dossiê, em letra grande, para colar na parede ou deixar ao lado do rádio. O título de qualquer uma pode ser outro, em **Ordem e títulos**.
+Essas folhas saem do mesmo dossiê, em letra grande. As redes e as regras de engajamento ficam na segunda página da ordem. O título de qualquer folha pode ser outro, em **Ordem e títulos**.
 
 ![Linha do tempo da operação](images/timeline.jpg)
-
-![Cartão de rádio](images/radio.jpg)
-
-![Regras de engajamento](images/roe.jpg)
 
 ![Escalação da noite](images/roster.jpg)
 

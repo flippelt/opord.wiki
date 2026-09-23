@@ -60,10 +60,10 @@ As quatro capas coloridas estão em [Folhas](Folhas#capa).
 
 | Modelo | Folhas que liga |
 | --- | --- |
-| Assalto | Capa, OPORD, linha do tempo, rádio, ROE, escalação, ORBAT |
+| Assalto | Capa, OPORD, linha do tempo, escalação, ORBAT |
 | Defesa | As mesmas do assalto |
 | Comboio | As do assalto, mais o CASEVAC |
-| Reconhecimento | Capa, OPORD, linha do tempo, rádio, intel, SITREP |
+| Reconhecimento | Capa, OPORD, linha do tempo, intel, SITREP |
 
 **Restrições / caveats** entram no cabeçalho e no rodapé: EYES ONLY, NOFORN, ORCON e WNINTEL. **REL TO** entra na mesma faixa. O nome ao lado é editável e começa com a sigla do clã, como `REL TO FALCÃO`.
 
@@ -87,7 +87,7 @@ Nome da operação, codinome, assunto, hora-H, área de operações, grid e terr
 
 ## Corpo da ordem
 
-A seção **Corpo (SMEAC)** alimenta a OPORD e o cartão de ROE.
+A seção **Corpo (SMEAC)** alimenta a ordem. As redes e as regras de engajamento saem na segunda página, com a assinatura.
 
 1. Forças inimigas, forças amigas, destacamentos, tempo e terreno
 2. Missão: quem, o quê, quando, onde, para quê
@@ -96,9 +96,7 @@ A seção **Corpo (SMEAC)** alimenta a OPORD e o cartão de ROE.
 5. Comando e comunicações
 6. **ROE**
 
-No cartão de ROE, cada frase fechada com ponto vira uma linha grande. Escreva uma regra por frase.
-
-**Comando e redes** alimenta a assinatura e o cartão de rádio: comandante, posto, indicativo, função, uma linha por rede (nome, frequência, indicativo), desafio, senha e sucessão.
+**Comando e redes** alimenta a assinatura e a tabela de redes dessa página: comandante, posto, indicativo, função, uma linha por rede (nome, frequência, indicativo), desafio, senha e sucessão.
 
 ## As outras folhas
 
