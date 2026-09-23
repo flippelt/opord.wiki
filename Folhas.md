@@ -70,7 +70,11 @@ Entra com **+ Página em branco**. Leva faixa, marca d'água, o nome do clã e, 
 
 ## Mapas
 
-Uma folha por lugar. No topo ficam duas imagens, cada uma no tamanho dela: o zoom do mapa à esquerda e a vista de drone à direita. Embaixo vão o grid, o azimute depois do desembarque, os pontos de referência e as observações da região. A grade por cima vale só para o zoom do mapa.
+Uma folha por lugar. No topo ficam o zoom do mapa e a vista de drone, no mesmo tamanho, ou uma imagem só. No retrato, a imagem única ocupa até metade da folha. A legenda de cada uma (Zoom, Drone, Mapa, Foto ou outro texto) é de quem monta o documento.
+
+Embaixo, o tipo da folha escolhe o texto. Área: grid, pontos de referência e observações. LZ: também o azimute após o desembarque. PZ: marcação e proa de decolagem. Objetivo: a direção de entrada. A grade por cima vale só para o zoom.
+
+Na paisagem, **Página inteira** deixa a imagem no resto da folha, com o cabeçalho e as faixas. As notas saem.
 
 ![Mapa geral da área](images/mapa-ao.jpg)
 

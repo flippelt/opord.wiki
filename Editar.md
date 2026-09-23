@@ -123,17 +123,30 @@ Em **Adicionar modelo**, ligue **Mapa**. Cada lugar é uma folha: o mapa geral n
 | Campo | Exemplo |
 | --- | --- |
 | Título | `LZ HAWK` |
-| Legenda | `Clareira oeste · H-30` |
-| Zoom do mapa | O mapa do jogo, mais fechado naquele ponto, à esquerda |
-| Vista de drone | A foto aérea do mesmo ponto, à direita |
+| Legenda da folha | `Clareira oeste · H-30` |
+| Tipo do mapa | Área, LZ, PZ, Objetivo ou Outro |
+| Imagens | Zoom e drone, ou uma imagem só |
+| Zoom do mapa | O mapa do jogo, mais fechado naquele ponto. Com as duas, fica à esquerda |
+| Legenda do zoom | `Zoom`, `Mapa`, `Foto` ou outro texto |
+| Vista de drone | A foto aérea do mesmo ponto. Com as duas, fica à direita |
+| Legenda do drone | `Drone`, ou outro texto |
 | Localização no grid | `166127` |
-| Azimute após o desembarque | `090 — leste, para o complexo` |
+| Azimute após o desembarque | Só no LZ. `090 — leste, para o complexo` |
+| Marcação | Só no PZ. `Fumaça verde + IR strobe` |
+| Proa de decolagem | Só no PZ. `270 — vento de 270` |
+| Direção de entrada | Só no objetivo. `Face noroeste, junto à rodovia` |
 | Pontos de referência | Clareira, trilha, prédio, via |
 | Observações da região | Luz, vento, o que não cruzar |
 
+**Tipo do mapa** escolhe o que aparece embaixo da imagem. Área e Outro levam grid, referências e observações. O LZ acrescenta o azimute após o desembarque. O PZ troca esse azimute pela marcação e pela proa de decolagem. O objetivo leva a direção de entrada.
+
+**Imagens** em **Uma imagem, maior** deixa só o zoom ou só o drone, o que estiver em **Qual imagem**. No retrato, essa figura ocupa até metade da folha. Com as duas, elas ficam lado a lado, no mesmo tamanho.
+
+**Legenda do zoom** e **Legenda do drone** escolhem Zoom, Drone, Mapa ou Foto. **Outra** abre o texto livre. Vazio usa Zoom e Drone.
+
 **Grade por cima do mapa** desenha uma grade no zoom. Se o print do jogo já veio quadriculado, deixe desligada. Com ela ligada, **Colunas** e **Linhas** definem a malha.
 
-**Página inteira** vale no modo paisagem. O zoom ocupa a folha toda, como um slide, sem cabeçalho, notas nem furos. No retrato, a folha continua com as duas imagens e as notas.
+**Página inteira** vale no modo paisagem. A imagem ocupa o resto da folha, embaixo do cabeçalho e das faixas. As notas saem. Se as duas imagens estão ligadas, entra o zoom. No retrato, a opção não muda a folha: use uma imagem só.
 
 PZ, no exemplo, é Pickup Zone: o ponto onde a aeronave busca o grupo. LZ é onde ela desembarca. Para escrever EZ no papel, mude o título da folha.
 
