@@ -52,6 +52,8 @@ As quatro capas coloridas estão em [Folhas](Folhas#capa).
 
 **Sentido:** Retrato ou Paisagem. O PDF e o PNG saem nesse tamanho.
 
+**Furos na folha** liga os três furos da lombada. No retrato, a folha se divide em três faixas iguais e cada furo fica no centro da sua faixa. Desligado, a folha sai lisa.
+
 **Idioma do papel:** Português ou English. Mudam os rótulos impressos e o texto que um modelo pronto escreve.
 
 **Modelo pronto** troca o nome, o assunto, a hora, a área e o corpo da ordem pelo roteiro daquele tipo, e liga as folhas da tabela. O logo do clã fica.
@@ -130,6 +132,8 @@ Em **Adicionar modelo**, ligue **Mapa**. Cada lugar é uma folha: o mapa geral n
 | Observações da região | Luz, vento, o que não cruzar |
 
 **Grade por cima do mapa** desenha uma grade no zoom. Se o print do jogo já veio quadriculado, deixe desligada. Com ela ligada, **Colunas** e **Linhas** definem a malha.
+
+**Página inteira** vale no modo paisagem. O zoom ocupa a folha toda, como um slide, sem cabeçalho, notas nem furos. No retrato, a folha continua com as duas imagens e as notas.
 
 PZ, no exemplo, é Pickup Zone: o ponto onde a aeronave busca o grupo. LZ é onde ela desembarca. Para escrever EZ no papel, mude o título da folha.
 
