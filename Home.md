@@ -1,6 +1,6 @@
 # OPORD
 
-Gerador de briefing classificado para clã de milsim. Você preenche no navegador e leva um PDF ou uma imagem para o Discord, a sala ou a TV.
+Gerador de briefing confidencial para clã de milsim. Você preenche no navegador e leva um PDF ou uma imagem para o Discord, a sala ou a TV.
 
 **Demo:** https://flippelt.github.io/opord/
 
