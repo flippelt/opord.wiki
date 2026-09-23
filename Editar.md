@@ -63,7 +63,7 @@ As quatro capas coloridas estão em [Folhas](Folhas#capa).
 | Comboio | As do assalto, mais o CASEVAC |
 | Reconhecimento | Capa, OPORD, linha do tempo, rádio, intel, SITREP |
 
-**Restrições / caveats** entram no cabeçalho e no rodapé: EYES ONLY, NOFORN, ORCON, WNINTEL, REL TO UNIDADE.
+**Restrições / caveats** entram no cabeçalho e no rodapé: EYES ONLY, NOFORN, ORCON e WNINTEL. **REL TO** entra na mesma faixa. O nome ao lado é editável e começa com a sigla do clã, como `REL TO FALCÃO`.
 
 **Nº de controle** vai na capa, ao lado da cópia.
 
@@ -112,7 +112,7 @@ O nome da seção no formulário é o nome da folha. A imagem de cada uma está 
 | ORBAT | Uma linha por elemento: escalão, designação, indicativo, chefe, efetivo, tarefa |
 | Linha do tempo | Marca (`H-30`, `H`, `EXFIL`), DTG e o que acontece. **+** acrescenta uma marca |
 | Escalação | Elemento, vaga, indicativo e o nome de quem joga |
-| Anexo de intel | Uma placa por foto: imagem, legenda, grid, fonte, DTG. **+ Placa de intel** acrescenta outra. Quatro fotos por folha |
+| Anexo de intel | Uma placa por foto: imagem, legenda, grid, fonte, DTG. **+ Placa de intel** acrescenta outra. Quatro fotos por folha. **Carimbo na foto** liga o carimbo vermelho em cada placa; o texto é editável e, vazio, o carimbo some |
 
 ## Mapas
 

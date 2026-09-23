@@ -46,7 +46,7 @@ O cartão de HVT leva o retrato e se o alvo é para capturar ou abater. O CASEVA
 
 ## Fotos
 
-Até quatro imagens por folha, com legenda, grid e fonte.
+Até quatro imagens por folha, com legenda, grid e fonte. Cada placa pode levar o carimbo vermelho **FOTO INTEL**. Em **Anexo de intel** dá para mudar o texto ou desligar o carimbo.
 
 ![Anexo com as fotos do briefing](images/intel.jpg)
 
