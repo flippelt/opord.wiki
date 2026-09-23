@@ -52,26 +52,30 @@ Até quatro imagens por folha, com legenda, grid e fonte. Cada placa pode levar 
 
 ## Linha do tempo, rádio, regras e escalação
 
-Essas folhas saem do mesmo dossiê, em letra grande, para colar na parede ou deixar ao lado do rádio.
+Essas folhas saem do mesmo dossiê, em letra grande, para colar na parede ou deixar ao lado do rádio. O título de qualquer uma pode ser outro, em **Ordem e títulos**.
 
-| Folha | O que mostra |
-| --- | --- |
-| Linha do tempo | H-30, hora-H, extração, cada marca na sua linha |
-| Rádio | Frequências, indicativos, desafio, senha e sucessão |
-| ROE | Cada frase das regras de engajamento, sozinha |
-| Escalação | Quem ocupa cada vaga |
+![Linha do tempo da operação](images/timeline.jpg)
 
-O título de qualquer uma pode ser outro, em **Ordem e títulos**.
+![Cartão de rádio](images/radio.jpg)
+
+![Regras de engajamento](images/roe.jpg)
+
+![Escalação da noite](images/roster.jpg)
+
+## Página em branco
+
+Entra com **+ Página em branco**. Leva faixa, marca d'água, o nome do clã e, se estiver pautada, as linhas para anotar.
+
+![Página em branco pautada](images/blank.jpg)
 
 ## Mapas
 
-Uma folha por lugar. O título e a legenda são os dessa folha, e a imagem é o recorte daquele ponto.
+Uma folha por lugar. O título e a legenda são os dessa folha, e a imagem é o recorte daquele ponto. A grade por cima é opcional. Sem imagem, a folha fica com o aviso SEM MAPA.
 
-| Folha | Título no exemplo |
-| --- | --- |
-| Mapa geral | MAPA — AO SUL |
-| Desembarque | LZ HAWK |
-| Embarque | PZ RAVEN |
-| Objetivo | OBJETIVO — BLOCO C2 |
+![Mapa geral da área](images/mapa-ao.jpg)
 
-A grade por cima é opcional. O print sobe em **Mapas**, no formulário. Sem imagem, a folha fica com o aviso SEM MAPA.
+![Recorte do LZ](images/mapa-lz.jpg)
+
+![Recorte do PZ](images/mapa-pz.jpg)
+
+![Recorte do objetivo](images/mapa-obj.jpg)

@@ -26,11 +26,11 @@ Antes de trocar, baixe o **JSON**. Ele reabre a operação em **Importar JSON**,
 
 | Campo | Onde aparece |
 | --- | --- |
-| Nome da unidade / clã | Capa, cabeçalho, assinatura |
-| Sigla | O selo, quando não há logo |
+| Nome da unidade / clã | Capa e cabeçalho de cada folha. Um campo só |
+| Sigla | Ao lado do nome, em todas as folhas. Também no selo e no patch, quando não há imagem |
 | Lema | Sob o nome, na capa |
 | Logo do clã | Capa, cabeçalho e assinatura |
-| Distintivo / patch | Canto da ordem |
+| Distintivo / patch | Canto do cabeçalho, nas folhas que levam o distintivo |
 
 Solte a imagem na área pontilhada ou use **Escolher arquivo**.
 
@@ -112,7 +112,7 @@ O nome da seção no formulário é o nome da folha. A imagem de cada uma está 
 | ORBAT | Uma linha por elemento: escalão, designação, indicativo, chefe, efetivo, tarefa |
 | Linha do tempo | Marca (`H-30`, `H`, `EXFIL`), DTG e o que acontece. **+** acrescenta uma marca |
 | Escalação | Elemento, vaga, indicativo e o nome de quem joga |
-| Anexo de intel | Uma placa por foto: imagem, legenda, grid, fonte, DTG. **+ Placa de intel** acrescenta outra. Quatro fotos por folha. **Carimbo na foto** liga o carimbo vermelho em cada placa; o texto é editável e, vazio, o carimbo some |
+| Anexo de intel | Uma placa por foto: imagem, legenda, grid, fonte, DTG e o texto do carimbo daquela placa. **Texto do carimbo** no topo vale para as placas sem texto próprio. **Carimbo nas fotos** esconde todos. Vazio nos dois some o carimbo |
 
 ## Mapas
 
