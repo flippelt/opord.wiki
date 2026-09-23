@@ -122,14 +122,14 @@ Em **Adicionar modelo**, ligue **Mapa**. Cada lugar é uma folha: o mapa geral n
 | --- | --- |
 | Título | `LZ HAWK` |
 | Legenda | `Clareira oeste · H-30` |
-| Mapa | O mapa da área, à esquerda. No Altis, a ilha ou o trecho maior |
-| Zoom do local | O mesmo mapa, mais fechado naquele ponto, à direita |
+| Zoom do mapa | O mapa do jogo, mais fechado naquele ponto, à esquerda |
+| Vista de drone | A foto aérea do mesmo ponto, à direita |
 | Localização no grid | `138086` |
 | Azimute após o desembarque | `090 — leste, para o complexo` |
 | Pontos de referência | Clareira, trilha, prédio, via |
 | Observações da região | Luz, vento, o que não cruzar |
 
-**Grade por cima** desenha uma grade na foto. Se o print do jogo já veio quadriculado, deixe desligada. Com ela ligada, **Colunas** e **Linhas** definem a malha.
+**Grade por cima do mapa** desenha uma grade no zoom. Se o print do jogo já veio quadriculado, deixe desligada. Com ela ligada, **Colunas** e **Linhas** definem a malha.
 
 PZ, no exemplo, é Pickup Zone: o ponto onde a aeronave busca o grupo. LZ é onde ela desembarca. Para escrever EZ no papel, mude o título da folha.
 

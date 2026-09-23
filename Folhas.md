@@ -70,7 +70,7 @@ Entra com **+ Página em branco**. Leva faixa, marca d'água, o nome do clã e, 
 
 ## Mapas
 
-Uma folha por lugar. No topo ficam duas imagens do mapa, cada uma no tamanho dela: a área à esquerda e o zoom daquele ponto à direita. Embaixo vão o grid, o azimute depois do desembarque, os pontos de referência e as observações da região. A grade por cima vale só para o mapa da esquerda.
+Uma folha por lugar. No topo ficam duas imagens, cada uma no tamanho dela: o zoom do mapa à esquerda e a vista de drone à direita. Embaixo vão o grid, o azimute depois do desembarque, os pontos de referência e as observações da região. A grade por cima vale só para o zoom do mapa.
 
 ![Mapa geral da área](images/mapa-ao.jpg)
 
