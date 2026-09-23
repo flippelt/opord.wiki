@@ -178,4 +178,8 @@ A figura fica grande e clara, no centro, por baixo do texto. O logo pequeno da c
 
 **Cor do texto** usa a cor da classificação, ou uma cor escolhida para combinar com o logo.
 
-Os carimbos são os chips embaixo. Cada um diz em qual folha cai: capa, OPORD, anexo de intel, ou todas. Ligar o chip carimba aquela folha. O oval **CONFIDENCIAL** é um carimbo, com o texto dele. A faixa colorida é que segue a classificação.
+Os carimbos são os blocos embaixo. Cada um diz em qual folha cai: capa, OPORD, anexo de intel, ou todas. Ligar o chip carimba aquela folha.
+
+**Termo em inglês** grava CLASSIFIED, UNCLASSIFIED, RESTRICTED, CONFIDENTIAL, SECRET ou TOP SECRET. **Outro texto** e **Texto do carimbo** aceitam qualquer palavra, em português ou inglês. **Linha de baixo** é a segunda linha do carimbo, por exemplo CLASSIFIED debaixo de CONFIDENTIAL. No carimbo CÓPIA, essa linha é o número da via.
+
+O oval começa como CONFIDENCIAL. A faixa colorida é que segue a classificação.
