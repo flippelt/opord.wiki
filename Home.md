@@ -1,3 +1,5 @@
+![Manual OPORD — Briefing Confidencial](images/manual.jpg)
+
 # OPORD
 
 Sabe aquele briefing que o clã passa no Discord antes da missão? O OPORD transforma isso num dossiê com cara de papel oficial, com capa, faixas de classificação, carimbos e marca d'água. Você preenche no navegador e leva um PDF ou as imagens para o Discord, para a sala ou para a TV.
