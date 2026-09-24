@@ -1,10 +1,12 @@
 # Folhas
 
-O exemplo é a operação **Serpente Negra**, do Grupo de Operações Falcão, em Altis. Um dossiê novo abre só com a capa. As outras folhas entram em **Adicionar modelo**. O passo a passo dos campos está em [Editar](Editar).
+Estas são todas as páginas que um dossiê pode ter. As imagens vêm da operação de exemplo, a **Serpente Negra**, do Grupo de Operações Falcão, em Altis.
+
+Você não precisa usar todas. Um dossiê novo abre só com a capa, e cada folha a mais entra em **Adicionar modelo**. Para saber o que preencher em cada uma, veja [Editar](Editar).
 
 ## Capa
 
-Classificação, logo, aviso de manuseio e o número da cópia. A cor segue o nível escolhido em **Documento**.
+É a primeira coisa que o pessoal vê. Leva a classificação, o logo do clã, o aviso de manuseio e o número da cópia. A cor muda conforme o nível que você escolhe em **Documento**, então dá para saber de longe se o papel é reservado ou ultra-secreto.
 
 ![Capa confidencial](images/capa.jpg)
 
@@ -16,19 +18,21 @@ Classificação, logo, aviso de manuseio e o número da cópia. A cor segue o n�
 
 ## Comunicado
 
-Aviso ao efetivo. Quando o tipo é convocação, a mesma folha leva servidor, mods, slotting e ponto de reunião.
+Serve para avisar o efetivo de alguma coisa. Se o tipo for convocação, a mesma folha também traz o que o pessoal precisa para a noite de jogo: servidor, mods, slotting e ponto de reunião.
 
 ![Comunicado da operação](images/notice.jpg)
 
 ## Ordem
 
-Situação, missão, execução, logística e comando. A segunda folha leva as redes, as regras de engajamento e a assinatura. O patch fica no canto.
+É o coração do dossiê. A primeira página segue a ordem clássica: situação, missão, execução, logística e comando. A segunda traz as redes de rádio, as regras de engajamento e a assinatura de quem manda. O patch do clã fica no canto.
 
 ![Primeira página da ordem](images/opord-1.jpg)
 
 ![Segunda página da ordem, com redes e assinatura](images/opord-2.jpg)
 
 ## Situação, revisão e efetivo
+
+Três folhas que acompanham a operação de perto. O **SITREP** é o relatório de situação: o que mudou desde a ordem e o que vem a seguir. O **AAR** é a revisão depois da operação, com o que funcionou, o que falhou e as lições para a próxima. O **ORBAT** mostra quem é quem na força, elemento por elemento.
 
 ![Relatório de situação](images/sitrep.jpg)
 
@@ -38,7 +42,7 @@ Situação, missão, execução, logística e comando. A segunda folha leva as r
 
 ## Alvo e evacuação
 
-O cartão de HVT leva o retrato e se o alvo é para capturar ou abater. O CASEVAC são as nove linhas do pedido.
+O cartão de **HVT** é a ficha de um alvo importante, com retrato e a indicação de capturar, abater ou só procurado. O **CASEVAC** é o pedido de evacuação de feridos no formato de nove linhas, pronto para alguém ler no rádio.
 
 ![Cartão do alvo](images/hvt-1.jpg)
 
@@ -46,13 +50,15 @@ O cartão de HVT leva o retrato e se o alvo é para capturar ou abater. O CASEVA
 
 ## Fotos
 
-Até quatro imagens por folha, com legenda, grid e fonte. Cada placa pode levar o carimbo vermelho **FOTO INTEL**. Em **Anexo de intel** dá para mudar o texto ou desligar o carimbo.
+O anexo de intel junta as imagens do briefing, até quatro por folha, cada uma com legenda, grid e fonte. Cada placa pode levar o carimbo vermelho **FOTO INTEL**. Se quiser outro texto, ou nenhum carimbo, isso fica em **Anexo de intel**.
 
 ![Anexo com as fotos do briefing](images/intel.jpg)
 
 ## Linha do tempo e escalação
 
-Essas folhas saem do mesmo dossiê, em letra grande. As redes e as regras de engajamento ficam na segunda página da ordem. O título de qualquer folha pode ser outro, em **Ordem e títulos**.
+A linha do tempo mostra os marcos da operação, da hora-H até a exfiltração. A escalação diz quem joga em cada vaga naquela noite. As duas usam letra grande, para ler de longe na tela ou na TV.
+
+O título de qualquer folha pode ser outro. Isso fica em **Ordem e títulos**.
 
 ![Linha do tempo da operação](images/timeline.jpg)
 
@@ -60,17 +66,17 @@ Essas folhas saem do mesmo dossiê, em letra grande. As redes e as regras de eng
 
 ## Página em branco
 
-Entra com **+ Página em branco**. Leva faixa, marca d'água, o nome do clã e, se estiver pautada, as linhas para anotar.
+Para o que não cabe em nenhuma outra folha. Entra com **+ Página em branco** e já vem com a faixa, a marca d'água e o nome do clã. Se você marcar como pautada, ela ganha linhas para anotar durante a missão.
 
 ![Página em branco pautada](images/blank.jpg)
 
 ## Mapas
 
-Uma folha por lugar. No topo ficam o zoom do mapa e a vista de drone, no mesmo tamanho, ou uma imagem só. No retrato, a imagem única ocupa até metade da folha. A legenda de cada uma (Zoom, Drone, Mapa, Foto ou outro texto) é de quem monta o documento.
+Cada lugar da operação ganha a sua folha: a área geral, o LZ, o PZ, o objetivo. No topo vão o zoom do mapa do jogo e a vista de drone, lado a lado e do mesmo tamanho. Se preferir uma imagem só, no retrato ela ocupa até metade da folha. A legenda de cada imagem (Zoom, Drone, Mapa, Foto ou o que você escrever) é você quem escolhe.
 
-Embaixo, o tipo da folha escolhe o texto. Área: grid, pontos de referência e observações. LZ: também o azimute após o desembarque. PZ: marcação e proa de decolagem. Objetivo: a direção de entrada. A grade por cima vale só para o zoom.
+Embaixo das imagens vêm as notas, e elas mudam conforme o tipo do lugar. Toda folha leva grid, pontos de referência e observações. O LZ acrescenta o azimute depois do desembarque. O PZ traz a marcação e a proa de decolagem. O objetivo traz a direção de entrada. A grade por cima vale só para o zoom.
 
-Na paisagem, **Página inteira** deixa a imagem no resto da folha, com o cabeçalho e as faixas. As notas saem.
+Na paisagem, **Página inteira** deixa a imagem ocupar o resto da folha, embaixo do cabeçalho e das faixas. Nesse caso as notas não aparecem.
 
 ![Mapa geral da área](images/mapa-ao.jpg)
 

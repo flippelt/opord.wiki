@@ -1,46 +1,60 @@
 # Editar
 
-O formulário fica à esquerda e o papel à direita. O que você muda aparece na hora. O zoom só afeta a tela.
+O formulário fica à esquerda e o papel à direita. Tudo o que você muda aparece na hora, então dá para ir preenchendo e conferindo ao mesmo tempo. O zoom mexe só na tela, não no papel.
 
 ![A estação, com a capa ao lado do formulário](images/overview.jpg)
 
-A primeira abertura traz a **Serpente Negra**. Para a operação do clã, use os campos por cima ou comece um **Novo dossiê**, que abre só com a capa.
+Na primeira vez, o OPORD abre com a **Serpente Negra** preenchida. Você pode escrever a operação do clã por cima dela ou clicar em **Novo dossiê** para começar do zero, só com a capa.
 
-## O que guardar
+## O caminho mais curto
 
-Neste navegador fica um dossiê. **Novo dossiê** e **Restaurar exemplo**, no fim do formulário, substituem o que está aberto.
+Se é a sua primeira operação, faça nesta ordem:
 
-Antes de trocar, baixe o **JSON**. Ele reabre a operação em **Importar JSON**, neste computador ou em outro. O **PDF** é o briefing pronto para a pasta do clã. Uma pasta com o PDF e o JSON de cada noite é o arquivo.
+1. Em **Identidade do clã**, coloque o nome, a sigla e o logo. Isso vale para todas as folhas.
+2. Em **Documento**, escolha a classificação e um **Modelo pronto**. O modelo já liga as folhas que aquele tipo de missão costuma ter.
+3. Preencha **Missão** e o **Corpo (SMEAC)**. É o texto da ordem.
+4. Acrescente mapas, fotos e o que mais precisar em **Adicionar modelo**.
+5. Clique em **Exportar PDF** para mandar ao clã e em **JSON** para guardar uma cópia que dá para editar depois.
+
+O resto desta página explica cada parte com mais calma.
+
+## Não perca o que você fez
+
+O navegador guarda um dossiê por vez. **Novo dossiê** e **Restaurar exemplo**, lá no fim do formulário, apagam o que está aberto e colocam outro no lugar.
+
+Por isso, antes de trocar de operação, baixe o **JSON**. É com ele que você reabre a operação depois, em **Importar JSON**, no mesmo computador ou em outro. O **PDF** é o briefing pronto para distribuir. Guardando o PDF e o JSON de cada noite numa pasta, você tem o arquivo inteiro do clã.
 
 | Botão | O que sai |
 | --- | --- |
 | Exportar PDF | O pacote inteiro, uma via para cada número de cópia |
 | Exportar PNG | Um zip com a imagem de cada folha, no mesmo sentido do papel |
 | Imprimir | A4, retrato ou paisagem, como está na tela |
-| JSON | O dossiê editável |
-| Importar JSON | Abre um arquivo desses de novo |
+| JSON | O dossiê, para editar de novo |
+| Importar JSON | Abre um arquivo desses |
 
-**Cópia nº** é a via que você está vendo. **De** é o total. A exportação numera de 01 até esse total.
+Sobre as cópias: se você vai distribuir cinco vias numeradas, coloque 5 em **De**. O PDF sai com as cinco, de 01 a 05. **Cópia nº** só escolhe qual delas aparece na tela.
 
 ## Identidade do clã
 
+Aqui entra o que faz o papel ser do seu clã, e não de um clã qualquer.
+
 | Campo | Onde aparece |
 | --- | --- |
-| Nome da unidade / clã | Capa e cabeçalho de cada folha. Um campo só |
-| Sigla | Ao lado do nome, em todas as folhas. Também no selo e no patch, quando não há imagem |
-| Lema | Sob o nome, na capa |
-| Logo do clã | Capa, cabeçalho e assinatura |
-| Distintivo / patch | Canto do cabeçalho, nas folhas que levam o distintivo |
+| Nome da unidade / clã | Na capa e no cabeçalho de cada folha |
+| Sigla | Ao lado do nome, em todas as folhas. Também vai no selo e no patch quando eles não têm imagem |
+| Lema | Embaixo do nome, na capa |
+| Logo do clã | Na capa, no cabeçalho e na assinatura |
+| Distintivo / patch | No canto do cabeçalho, nas folhas que levam o distintivo |
 
-Solte a imagem na área pontilhada ou use **Escolher arquivo**.
+Para as imagens, arraste o arquivo até a área pontilhada ou use **Escolher arquivo**.
 
 ## Documento
 
-**Tipo** escolhe o nome do papel: OPORD, FRAGO, WARNORD, CONOPS, comunicado, convocação, boletim, SITREP, AAR, CASEVAC, HVT, ORBAT ou intel. Escolher um tipo também liga a folha correspondente.
+**Tipo** é o nome que vai no papel: OPORD, FRAGO, WARNORD, CONOPS, comunicado, convocação, boletim, SITREP, AAR, CASEVAC, HVT, ORBAT ou intel. Quando você escolhe um tipo, a folha dele já entra no pacote.
 
-**Classificação** muda a cor da capa, das faixas e da marca d'água.
+**Classificação** muda a cor da capa, das faixas e da marca d'água. Os nomes seguem os graus brasileiros, e a tabela mostra o equivalente da OTAN:
 
-| No papel | Equivalente NATO |
+| No papel | Equivalente OTAN |
 | --- | --- |
 | OSTENSIVO | UNCLASSIFIED |
 | RESERVADO | RESTRICTED |
@@ -50,13 +64,13 @@ Solte a imagem na área pontilhada ou use **Escolher arquivo**.
 
 As quatro capas coloridas estão em [Folhas](Folhas#capa).
 
-**Sentido:** Retrato ou Paisagem. O PDF e o PNG saem nesse tamanho.
+**Sentido** é retrato ou paisagem. O PDF e o PNG saem no sentido que você escolher.
 
-**Furos na folha** liga os três furos da lombada. No retrato, a folha se divide em três faixas iguais e cada furo fica no centro da sua faixa. Desligado, a folha sai lisa.
+**Furos na folha** desenha os três furos de fichário na lateral. No retrato, a folha é dividida em três partes iguais, com um furo no meio de cada. Se desligar, a folha sai lisa.
 
-**Idioma do papel:** Português ou English. Mudam os rótulos impressos e o texto que um modelo pronto escreve.
+**Idioma do papel** pode ser Português ou English. Muda os rótulos impressos e o texto que o modelo pronto escreve.
 
-**Modelo pronto** troca o nome, o assunto, a hora, a área e o corpo da ordem pelo roteiro daquele tipo, e liga as folhas da tabela. O logo do clã fica.
+**Modelo pronto** preenche o nome, o assunto, a hora, a área e o corpo da ordem com um roteiro daquele tipo de missão, e liga as folhas da tabela abaixo. O logo do clã não muda.
 
 | Modelo | Folhas que liga |
 | --- | --- |
@@ -65,58 +79,62 @@ As quatro capas coloridas estão em [Folhas](Folhas#capa).
 | Comboio | As do assalto, mais o CASEVAC |
 | Reconhecimento | Capa, OPORD, linha do tempo, intel, SITREP |
 
-**Restrições / caveats** entram no cabeçalho e no rodapé: EYES ONLY, NOFORN, ORCON e WNINTEL. **REL TO** entra na mesma faixa. O nome ao lado é editável e começa com a sigla do clã, como `REL TO FALCÃO`.
+**Restrições / caveats** são as marcas de quem pode ler o papel. Elas aparecem no cabeçalho e no rodapé: EYES ONLY, NOFORN, ORCON e WNINTEL. **REL TO** fica na mesma faixa e diz para quem o documento foi liberado. O nome ao lado dele você pode editar, e ele começa com a sigla do clã, como `REL TO FALCÃO`.
 
-**Nº de controle** vai na capa, ao lado da cópia.
+**Nº de controle** vai na capa, ao lado do número da cópia.
 
-**No pacote** lista o que já está no dossiê. O botão tira a folha. **Adicionar modelo** coloca uma folha que ainda não está.
+**No pacote** mostra as folhas que já estão no dossiê. O botão ao lado de cada uma tira aquela folha. Para acrescentar uma que ainda não está, use **Adicionar modelo**.
 
 ### Ordem e títulos
 
-Em **Ordem e títulos**, cada folha ligada tem **Título nesta folha**. Vazio deixa o nome de sempre. **Subir** e **Descer** mudam o lugar dela no pacote.
+Cada folha ligada tem o campo **Título nesta folha**. Deixe vazio para usar o nome de sempre, ou escreva outro. **Subir** e **Descer** mudam a posição da folha no pacote.
 
-**+ Página em branco** cria uma folha com faixa, marca d'água e o logo. Ela entra antes das fotos. Os campos são **Título**, **Linha menor** e **Texto**. **Pautada** desenha linhas para anotar na mesa. **Remover página** tira essa folha.
+**+ Página em branco** cria uma folha com faixa, marca d'água e o logo, que entra antes das fotos. Ela tem **Título**, **Linha menor** e **Texto**. Se marcar **Pautada**, ganha linhas para anotar na mesa. **Remover página** apaga essa folha.
 
 ## Origem, destino e tempo
 
-Origem (FROM), destino (TO), info (CC), precedência (FLASH, IMEDIATO, PRIORIDADE, ROTINA), DTG de emissão, local, número da ordem, carta / mapa e fuso. A hora-H da missão aparece na linha do tempo junto com o fuso.
+É o cabeçalho de mensagem da ordem: origem (FROM), destino (TO), com cópia para (CC), precedência (FLASH, IMEDIATO, PRIORIDADE ou ROTINA), DTG de emissão, local, número da ordem, carta ou mapa usado e fuso. O DTG é o grupo data-hora no formato militar. A hora-H da missão aparece na linha do tempo, junto com o fuso.
 
 ## Missão
 
-Nome da operação, codinome, assunto, hora-H, área de operações, grid e terreno. O nome entra no título de várias folhas, no formato `OP. SERPENTE NEGRA`.
+Nome da operação, codinome, assunto, hora-H, área de operações, grid e terreno. O nome aparece no título de várias folhas, no formato `OP. SERPENTE NEGRA`.
 
 ## Corpo da ordem
 
-A seção **Corpo (SMEAC)** alimenta a ordem. As redes e as regras de engajamento saem na segunda página, com a assinatura.
+A seção **Corpo (SMEAC)** é o texto da ordem. SMEAC são as cinco partes clássicas: situação, missão, execução, apoio (logística) e comando. As redes e as regras de engajamento saem na segunda página, junto com a assinatura.
 
-1. Forças inimigas, forças amigas, destacamentos, tempo e terreno
-2. Missão: quem, o quê, quando, onde, para quê
-3. Conceito, tarefas e coordenação
+1. Situação: forças inimigas, forças amigas, destacamentos, tempo e terreno
+2. Missão: quem, o quê, quando, onde e para quê
+3. Execução: conceito, tarefas e coordenação
 4. Logística
 5. Comando e comunicações
-6. **ROE**
+6. **ROE**, as regras de engajamento
 
-**Comando e redes** alimenta a assinatura e a tabela de redes dessa página: comandante, posto, indicativo, função, uma linha por rede (nome, frequência, indicativo), desafio, senha e sucessão.
+**Comando e redes** preenche a assinatura e a tabela de rádio dessa segunda página: comandante, posto, indicativo, função, uma linha por rede (nome, frequência e indicativo), desafio, senha e a sucessão de comando.
 
 ## As outras folhas
 
-O nome da seção no formulário é o nome da folha. A imagem de cada uma está em [Folhas](Folhas).
+Cada seção do formulário tem o mesmo nome da folha que ela preenche. A imagem de cada uma está em [Folhas](Folhas).
 
 | Seção | O que preencher |
 | --- | --- |
-| Comunicado / convocação | Número, audiência, assunto, texto, determinações, vigência, distribuição. Para a noite de jogo: apresentação, comparecimento, servidor, ponto de reunião, mods, slotting, uniforme |
-| SITREP | Período, inimigo, forças amigas, situação própria, pendências, intenção |
-| AAR | O que aconteceu, o que funcionou, o que falhou, lições, manter, melhorar, baixas, BDA |
-| CASEVAC (9 linhas) | Local do PZ, frequência, precedência dos pacientes, equipamento, tipo, segurança, marcação, nacionalidade, terreno. O rótulo de cada linha está no campo |
-| HVT | Um cartão por alvo: retrato, nome, alias, CAPTURE / KILL / WANTED, função, nacionalidade, grid, último avistamento, descrição, armamento, associados, orientação |
-| ORBAT | Uma linha por elemento: escalão, designação, indicativo, chefe, efetivo, tarefa |
-| Linha do tempo | Marca (`H-30`, `H`, `EXFIL`), DTG e o que acontece. **+** acrescenta uma marca |
+| Comunicado / convocação | Número, audiência, assunto, texto, determinações, vigência e distribuição. Para a noite de jogo: apresentação, comparecimento, servidor, ponto de reunião, mods, slotting e uniforme |
+| SITREP | Período, inimigo, forças amigas, situação própria, pendências e intenção |
+| AAR | O que aconteceu, o que funcionou, o que falhou, lições, o que manter, o que melhorar, baixas e BDA (a avaliação do dano causado) |
+| CASEVAC (9 linhas) | Local do PZ, frequência, precedência dos pacientes, equipamento, tipo, segurança, marcação, nacionalidade e terreno. Cada campo já diz qual é a linha |
+| HVT | Um cartão por alvo: retrato, nome, alias, CAPTURE / KILL / WANTED, função, nacionalidade, grid, último avistamento, descrição, armamento, associados e orientação |
+| ORBAT | Uma linha por elemento: escalão, designação, indicativo, chefe, efetivo e tarefa |
+| Linha do tempo | Marca (`H-30`, `H`, `EXFIL`), DTG e o que acontece. O **+** acrescenta outra marca |
 | Escalação | Elemento, vaga, indicativo e o nome de quem joga |
-| Anexo de intel | Uma placa por foto: imagem, legenda, grid, fonte, DTG e o texto do carimbo daquela placa. **Texto do carimbo** no topo vale para as placas sem texto próprio. **Carimbo nas fotos** esconde todos. Vazio nos dois some o carimbo |
+| Anexo de intel | Uma placa por foto: imagem, legenda, grid, fonte, DTG e o texto do carimbo daquela placa |
+
+Sobre o carimbo das fotos: o **Texto do carimbo** no topo do anexo vale para todas as placas que não têm texto próprio. **Carimbo nas fotos** desligado esconde todos. Se o texto ficar vazio no topo e na placa, aquela placa sai sem carimbo.
 
 ## Mapas
 
-Em **Adicionar modelo**, ligue **Mapa**. Cada lugar é uma folha: o mapa geral numa, o LZ mais fechado noutra, o PZ e o objetivo nas seguintes. **+ Outro mapa** acrescenta a próxima.
+Em **Adicionar modelo**, ligue **Mapa**. Cada lugar vira uma folha: o mapa geral numa, o LZ mais de perto noutra, depois o PZ e o objetivo. **+ Outro mapa** acrescenta a próxima.
+
+No exemplo, PZ quer dizer Pickup Zone, o ponto onde a aeronave busca o grupo. LZ é onde ela deixa o grupo. Se o seu clã fala EZ, é só mudar o título da folha.
 
 | Campo | Exemplo |
 | --- | --- |
@@ -124,62 +142,60 @@ Em **Adicionar modelo**, ligue **Mapa**. Cada lugar é uma folha: o mapa geral n
 | Legenda da folha | `Clareira oeste · H-30` |
 | Tipo do mapa | Área, LZ, PZ, Objetivo ou Outro |
 | Imagens | Zoom e drone, ou uma imagem só |
-| Zoom do mapa | O mapa do jogo, mais fechado naquele ponto. Com as duas, fica à esquerda |
+| Zoom do mapa | O mapa do jogo, bem perto daquele ponto. Com as duas imagens, fica à esquerda |
 | Legenda do zoom | `Zoom`, `Mapa`, `Foto` ou outro texto |
-| Vista de drone | A foto aérea do mesmo ponto. Com as duas, fica à direita |
-| Legenda do drone | `Drone`, ou outro texto |
+| Vista de drone | A foto aérea do mesmo ponto. Com as duas imagens, fica à direita |
+| Legenda do drone | `Drone` ou outro texto |
 | Localização no grid | `166127` |
 | Azimute após o desembarque | Só no LZ. `090 — leste, para o complexo` |
 | Marcação | Só no PZ. `Fumaça verde + IR strobe` |
 | Proa de decolagem | Só no PZ. `270 — vento de 270` |
 | Direção de entrada | Só no objetivo. `Face noroeste, junto à rodovia` |
-| Pontos de referência | Clareira, trilha, prédio, via |
-| Observações da região | Luz, vento, o que não cruzar |
+| Pontos de referência | Clareira, trilha, prédio, estrada |
+| Observações da região | Luz, vento, o que não atravessar |
 
-**Tipo do mapa** escolhe o que aparece embaixo da imagem. Área e Outro levam grid, referências e observações. O LZ acrescenta o azimute após o desembarque. O PZ troca esse azimute pela marcação e pela proa de decolagem. O objetivo leva a direção de entrada.
+**Tipo do mapa** decide quais notas aparecem embaixo da imagem. Grid, pontos de referência e observações entram em todos os tipos. O resto depende do tipo, como a tabela mostra.
 
-**Imagens** em **Uma imagem, maior** deixa só o zoom ou só o drone, o que estiver em **Qual imagem**. No retrato, essa figura ocupa até metade da folha. Com as duas, elas ficam lado a lado, no mesmo tamanho.
+**Imagens** em **Uma imagem, maior** mostra só o zoom ou só o drone, o que você escolher em **Qual imagem**. No retrato, essa imagem ocupa até metade da folha. Com as duas, elas ficam lado a lado, do mesmo tamanho.
 
-**Legenda do zoom** e **Legenda do drone** escolhem Zoom, Drone, Mapa ou Foto. **Outra** abre o texto livre. Vazio usa Zoom e Drone.
+**Legenda do zoom** e **Legenda do drone** oferecem Zoom, Drone, Mapa e Foto. **Outra** deixa você escrever o que quiser. Se ficar vazio, sai Zoom e Drone.
 
-**Grade por cima do mapa** desenha uma grade no zoom. Se o print do jogo já veio quadriculado, deixe desligada. Com ela ligada, **Colunas** e **Linhas** definem a malha.
+**Grade por cima do mapa** desenha uma grade sobre o zoom. Se o print do jogo já tem a grade, deixe desligada. Ligada, **Colunas** e **Linhas** definem o tamanho da malha.
 
-**Página inteira** vale no modo paisagem. A imagem ocupa o resto da folha, embaixo do cabeçalho e das faixas. As notas saem. Se as duas imagens estão ligadas, entra o zoom. No retrato, a opção não muda a folha: use uma imagem só.
-
-PZ, no exemplo, é Pickup Zone: o ponto onde a aeronave busca o grupo. LZ é onde ela desembarca. Para escrever EZ no papel, mude o título da folha.
+**Página inteira** só funciona na paisagem. A imagem ocupa todo o espaço embaixo do cabeçalho e das faixas, e as notas não aparecem. Se as duas imagens estiverem ligadas, fica o zoom. No retrato, a opção não muda nada. Para uma imagem maior no retrato, use uma imagem só.
 
 **Remover mapa** tira aquela folha.
 
 ## Carimbos e marca d'água
 
-A marca vale para todas as folhas.
+A marca d'água vale para todas as folhas do pacote.
 
 ![Seletor da marca d'água, com o texto na diagonal e os carimbos](images/marca-seletor.jpg)
 
-**Marca d'água**
+**Marca d'água** pode ser:
 
 - Nenhuma
 - Texto grande na diagonal
 - Mosaico repetido
 
-**Texto da marca d'água** vazio usa a classificação (CONFIDENCIAL, SECRETO…).
+Se o **Texto da marca d'água** ficar vazio, entra o nome da classificação (CONFIDENCIAL, SECRETO…).
 
-**Figura por baixo**
+**Figura por baixo** pode ser:
 
 - Nenhuma
-- Logo do clã, o mesmo da identidade
-- Outra imagem, só para a marca
+- O logo do clã, o mesmo da identidade
+- Outra imagem, só para a marca d'água
 
-A figura fica grande e clara, no centro, por baixo do texto. O logo pequeno da capa e do cabeçalho continua no lugar.
+A figura fica grande e clarinha no centro da folha, por baixo do texto. O logo pequeno da capa e do cabeçalho continua onde estava.
 
 ![Figura por baixo como outra imagem, com a cor do texto escolhida](images/marca-seletor-aberto.jpg)
 
-**Texto confidencial por cima** deixa a palavra grande na diagonal sobre a figura. Desligado, fica só a figura. O mosaico, quando escolhido, continua à parte.
+**Texto confidencial por cima** coloca a palavra grande na diagonal em cima da figura. Desligado, fica só a figura. O mosaico, se você escolheu, continua do mesmo jeito.
 
-**Cor do texto** usa a cor da classificação, ou uma cor escolhida para combinar com o logo.
+**Cor do texto** usa a cor da classificação ou outra cor, se você quiser combinar com o logo.
 
-Os carimbos são os blocos embaixo. Cada um diz em qual folha cai: capa, OPORD, anexo de intel, ou todas. Ligar o chip carimba aquela folha.
+Embaixo da marca d'água ficam os carimbos: EYES ONLY, CÓPIA, DESTROY AFTER ACTION e outros. Cada um diz em qual folha cai (capa, OPORD, anexo de intel ou todas). Ligue o chip para carimbar aquela folha.
 
-**Termo em inglês** grava CLASSIFIED, UNCLASSIFIED, RESTRICTED, CONFIDENTIAL, SECRET ou TOP SECRET. **Outro texto** e **Texto do carimbo** aceitam qualquer palavra, em português ou inglês. **Linha de baixo** é a segunda linha do carimbo, por exemplo CLASSIFIED debaixo de CONFIDENTIAL. No carimbo CÓPIA, essa linha é o número da via.
+**Termo em inglês** escolhe CLASSIFIED, UNCLASSIFIED, RESTRICTED, CONFIDENTIAL, SECRET ou TOP SECRET. **Outro texto** e **Texto do carimbo** aceitam qualquer palavra, em português ou em inglês. **Linha de baixo** é a linha menor do carimbo, como CLASSIFIED embaixo de CONFIDENTIAL. No carimbo CÓPIA, essa linha é o número da via.
 
-O oval começa como CONFIDENCIAL. A faixa colorida é que segue a classificação.
+O carimbo oval começa escrito CONFIDENCIAL, seja qual for a classificação. Quem muda de cor com a classificação são as faixas.

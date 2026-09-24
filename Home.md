@@ -1,25 +1,35 @@
 # OPORD
 
-Gerador de briefing confidencial para clã de milsim. Você preenche no navegador e leva um PDF ou uma imagem para o Discord, a sala ou a TV.
+Sabe aquele briefing que o clã passa no Discord antes da missão? O OPORD transforma isso num dossiê com cara de papel oficial, com capa, faixas de classificação, carimbos e marca d'água. Você preenche no navegador e leva um PDF ou as imagens para o Discord, para a sala ou para a TV.
 
-**Demo:** https://flippelt.github.io/opord/
+Quer só dar uma olhada? Abra a [demo](https://flippelt.github.io/opord/). Não precisa instalar nada.
 
-**Código e instalação:** [README](https://github.com/flippelt/opord)
+## Por onde começar
 
-## Nesta wiki
+- [Editar](Editar) mostra como preencher o dossiê, do nome do clã até o PDF.
+- [Folhas](Folhas) mostra cada página que o pacote pode ter e como ela sai no papel.
 
-- [Editar](Editar) — como preencher o dossiê, a marca d'água, o mapa e a exportação
-- [Folhas](Folhas) — cada página do pacote, com a imagem
+## Abrir no seu computador
 
-## Abrir na sua máquina
+Instale o [Node.js 22](https://nodejs.org/) uma vez. Depois é só dar dois cliques no arquivo do seu sistema:
 
-Instale o [Node.js 22](https://nodejs.org/) uma vez e dê dois cliques em `Abrir-OPORD.command` (Mac), `Abrir-OPORD.bat` (Windows) ou `abrir-opord.sh` (Linux). A janela precisa ficar aberta. Fechar ela encerra o programa.
+| Sistema | Arquivo |
+| --- | --- |
+| Mac | `Abrir-OPORD.command` |
+| Windows | `Abrir-OPORD.bat` |
+| Linux | `abrir-opord.sh` |
 
-No terminal:
+Deixe a janela que abrir rodando enquanto estiver usando. Se ela fechar, o OPORD fecha junto.
+
+Prefere o terminal?
 
 ```bash
 npm install
 npm run abrir
 ```
 
-A primeira vez abre a operação de exemplo **Serpente Negra**, em Altis.
+## O que fica salvo
+
+Tudo fica no seu navegador. Nada é enviado para lugar nenhum. Na primeira vez, o OPORD abre com uma operação de exemplo, a **Serpente Negra**, em Altis, para você ver como as folhas se encaixam antes de montar a sua.
+
+O código e a licença estão no [README](https://github.com/flippelt/opord).
