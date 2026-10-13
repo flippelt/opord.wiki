@@ -196,6 +196,6 @@ A figura fica grande e clarinha no centro da folha, por baixo do texto. O logo p
 
 Embaixo da marca d'água ficam os carimbos: EYES ONLY, CÓPIA, DESTROY AFTER ACTION e outros. Cada um diz em qual folha cai (capa, OPORD, anexo de intel ou todas). Ligue o chip para carimbar aquela folha.
 
-**Termo em inglês** escolhe CLASSIFIED, UNCLASSIFIED, RESTRICTED, CONFIDENTIAL, SECRET ou TOP SECRET. **Outro texto** e **Texto do carimbo** aceitam qualquer palavra, em português ou em inglês. **Linha de baixo** é a linha menor do carimbo, como CLASSIFIED embaixo de CONFIDENTIAL. No carimbo CÓPIA, essa linha é o número da via.
+**Termo em inglês** escolhe CLASSIFIED, UNCLASSIFIED, RESTRICTED, CONFIDENTIAL, SECRET ou TOP SECRET. **Outro texto** e **Texto do carimbo** aceitam qualquer palavra, em português ou em inglês. **Linha de baixo** é a linha menor do carimbo, como CONFIDENTIAL embaixo de CONFIDENCIAL. No carimbo CÓPIA, essa linha é o número da via.
 
 O carimbo oval começa escrito CONFIDENCIAL, seja qual for a classificação. Quem muda de cor com a classificação são as faixas.
