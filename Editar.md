@@ -177,20 +177,31 @@ Cada carimbo aparece com uma caixa, o nome e a folha onde ele cai (capa, OPORD, 
 
 ## Ordem
 
-A ordem tem duas folhas.
+A ordem tem duas folhas e segue as cinco partes clássicas (SMEAC): situação, missão, execução, logística e comando.
 
-A **OPORD 1/2** traz o cabeçalho de mensagem (número da ordem, assunto, origem, destino, cópia para, precedência, hora-H, fuso, AO, grid, carta e terreno) e as três primeiras partes do SMEAC:
+A **OPORD 1/2** traz o cabeçalho de mensagem (número da ordem, assunto, origem, destino, cópia para, precedência, hora-H, fuso, AO, grid, carta e terreno) e as três primeiras partes:
 
-1. Situação: forças inimigas, forças amigas, destacamentos, tempo e terreno
-2. Missão: quem, o quê, quando, onde e para quê
-3. Execução: conceito, tarefas e coordenação
+1. **Situação:** forças inimigas, forças amigas, destacamentos, tempo e terreno, e **considerações civis** (vila habitada, prédios protegidos, toque de recolher). Embaixo do inimigo cabe a **linha de ação provável do inimigo**: o que ele deve fazer quando houver contato. Ela só aparece se você preencher.
+2. **Missão:** quem, o quê, quando, onde e para quê.
+3. **Execução:**
+   - **Intenção do comandante:** para que serve a operação e como ela deve terminar. É o que o grupo segue quando o plano não der certo.
+   - Conceito.
+   - Tarefas.
+   - Coordenação.
 
 A **OPORD 2/2** traz o resto:
 
-4. Logística
-5. Comando e comunicações, com a tabela de redes (nome, frequência e indicativo), desafio, senha e sucessão de comando
+4. **Logística.**
+5. **Comando e comunicações:** posição do comandante e do posto de comando, a tabela de redes (nome, frequência e indicativo), desafio, senha, **senha corrida** e sucessão de comando.
 
-Depois vêm as **ROE**, as regras de engajamento, e a assinatura.
+No bloco **Sinais** entram os sinais visuais e a pirotecnia (o que quer dizer cada cor de fumaça ou de flare), os sinais de reconhecimento e as **palavras-código**, uma por linha, como `JACKPOT` = HVT capturado. **+ Palavra-código** acrescenta outra. Na folha, só sai o que estiver preenchido.
+
+Depois vêm as **ROE**, as regras de engajamento, e o **fechamento**:
+
+- **ACUSAR RECEBIMENTO**, ligado por padrão, pede que cada destinatário confirme que recebeu a ordem.
+- A assinatura.
+- Os **anexos**, que saem sozinhos das folhas do pacote, com letras A, B, C… na ordem de Geral. Os mapas viram um anexo só, e os cartões de HVT também. A capa, o comunicado, o SITREP e o AAR são documentos à parte e ficam fora da lista. O anexo de intel usa a letra que recebeu na lista.
+- A **distribuição**: para quem vai cada via.
 
 ## Assinatura
 

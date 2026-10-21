@@ -24,7 +24,7 @@ Serve para avisar o efetivo de alguma coisa. Se o tipo for convocação, a mesma
 
 ## Ordem
 
-É o coração do dossiê. A primeira página segue a ordem clássica: situação, missão, execução, logística e comando. A segunda traz as redes de rádio, as regras de engajamento e a assinatura de quem manda, que pode ir em letra cursiva, com a insígnia da patente ao lado. O patch do clã fica no canto.
+É o coração do dossiê. A primeira página traz a situação (com as considerações civis), a missão e a execução, que começa pela intenção do comandante. A segunda traz a logística e o comando: redes de rádio, senhas, sinais visuais e palavras-código. Depois vêm as regras de engajamento, o ACUSAR RECEBIMENTO e a assinatura de quem manda, que pode ir em letra cursiva, com a insígnia da patente ao lado. Embaixo saem os anexos, com a letra de cada folha do pacote, e a distribuição. O patch do clã fica no canto.
 
 ![Primeira página da ordem](images/opord-1.jpg)
 
