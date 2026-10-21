@@ -2,11 +2,11 @@
 
 Estas são todas as páginas que um dossiê pode ter. As imagens vêm da operação de exemplo, a **Serpente Negra**, do Grupo de Operações Falcão, em Altis.
 
-Você não precisa usar todas. Um dossiê novo abre só com a capa, e cada folha a mais entra em **Adicionar modelo**. Para saber o que preencher em cada uma, veja [Editar](Editar).
+Você não precisa usar todas. No **Novo dossiê**, cada tipo de documento já vem com as folhas que costuma ter, e você marca ou desmarca o resto. Depois, no **Geral**, dá para pôr ou tirar folhas quando quiser. Para saber o que preencher em cada uma, veja [Editar](Editar).
 
 ## Capa
 
-É a primeira coisa que o pessoal vê. Leva a classificação, o logo do clã, o aviso de manuseio e o número da cópia. A cor muda conforme o nível que você escolhe em **Documento**, então dá para saber de longe se o papel é reservado ou ultra-secreto.
+É a primeira coisa que o pessoal vê. Leva a classificação, o logo do clã, o aviso de manuseio e o número da cópia. A cor muda conforme o nível que você escolhe em **Geral**, então dá para saber de longe se o papel é reservado ou ultra-secreto.
 
 ![Capa confidencial](images/capa.jpg)
 
@@ -24,7 +24,7 @@ Serve para avisar o efetivo de alguma coisa. Se o tipo for convocação, a mesma
 
 ## Ordem
 
-É o coração do dossiê. A primeira página segue a ordem clássica: situação, missão, execução, logística e comando. A segunda traz as redes de rádio, as regras de engajamento e a assinatura de quem manda. O patch do clã fica no canto.
+É o coração do dossiê. A primeira página segue a ordem clássica: situação, missão, execução, logística e comando. A segunda traz as redes de rádio, as regras de engajamento e a assinatura de quem manda, que pode ir em letra cursiva, com a insígnia da patente ao lado. O patch do clã fica no canto.
 
 ![Primeira página da ordem](images/opord-1.jpg)
 
@@ -32,11 +32,13 @@ Serve para avisar o efetivo de alguma coisa. Se o tipo for convocação, a mesma
 
 ## Situação, revisão e efetivo
 
-Três folhas que acompanham a operação de perto. O **SITREP** é o relatório de situação: o que mudou desde a ordem e o que vem a seguir. O **AAR** é a revisão depois da operação, com o que funcionou, o que falhou e as lições para a próxima. O **ORBAT** mostra quem é quem na força, elemento por elemento.
+Três folhas que acompanham a operação de perto. O **SITREP** é o relatório de situação: o que mudou desde a ordem e o que vem a seguir. O **AAR** é a revisão depois da operação: o que aconteceu, o que manter, o que melhorar e as lições para a próxima. Quando a ordem tem linha do tempo ou mapas de LZ, PZ e objetivo, o AAR ganha uma segunda folha, a **execução**, que compara a hora planejada com a real e marca cada objetivo como cumprido, parcial ou não cumprido. O **ORBAT** mostra quem é quem na força, elemento por elemento.
 
 ![Relatório de situação](images/sitrep.jpg)
 
 ![Revisão depois da operação](images/aar.jpg)
+
+![Execução: planejado × real e objetivos](images/aar-execucao.jpg)
 
 ![Organização da força](images/orbat.jpg)
 
@@ -58,15 +60,13 @@ O anexo de intel junta as imagens do briefing, até quatro por folha, cada uma c
 
 A linha do tempo mostra os marcos da operação, da hora-H até a exfiltração. A escalação diz quem joga em cada vaga naquela noite. As duas usam letra grande, para ler de longe na tela ou na TV.
 
-O título de qualquer folha pode ser outro. Isso fica em **Ordem e títulos**.
-
 ![Linha do tempo da operação](images/timeline.jpg)
 
 ![Escalação da noite](images/roster.jpg)
 
 ## Página em branco
 
-Para o que não cabe em nenhuma outra folha. Entra com **+ Página em branco** e já vem com a faixa, a marca d'água e o nome do clã. Se você marcar como pautada, ela ganha linhas para anotar durante a missão.
+Para o que não cabe em nenhuma outra folha. Entra com **+ Página em branco**, no Geral, e já vem com a faixa, a marca d'água e o nome do clã. É a única folha com título livre. Se você marcar como pautada, ela ganha linhas para anotar durante a missão.
 
 ![Página em branco pautada](images/blank.jpg)
 
