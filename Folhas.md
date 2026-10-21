@@ -32,7 +32,7 @@ Serve para avisar o efetivo de alguma coisa. Se o tipo for convocação, a mesma
 
 ## Situação, revisão e efetivo
 
-Três folhas que acompanham a operação de perto. O **SITREP** é o relatório de situação: o que mudou desde a ordem e o que vem a seguir. O **AAR** é a revisão depois da operação: o que aconteceu, o que manter, o que melhorar e as lições para a próxima. Quando a ordem tem linha do tempo ou mapas de LZ, PZ e objetivo, o AAR ganha uma segunda folha, a **execução**, que compara a hora planejada com a real e marca cada objetivo como cumprido, parcial ou não cumprido. O **ORBAT** mostra quem é quem na força, elemento por elemento.
+Três folhas que acompanham a operação de perto. O **SITREP** é o relatório de situação: o que mudou desde a ordem e o que vem a seguir. O **AAR** é a revisão depois da operação: o que aconteceu, o que manter, o que melhorar e as lições para a próxima. Quando a ordem tem linha do tempo ou mapas de LZ, PZ e objetivo, o AAR ganha uma segunda folha, a **execução**. Ela compara a hora planejada com a real e marca cada objetivo como cumprido, parcial ou não cumprido. Também traz as baixas de cada elemento do ORBAT (KIA, WIA e ACE) e as ações para a próxima operação, cada uma com responsável. O **ORBAT** mostra quem é quem na força, elemento por elemento.
 
 ![Relatório de situação](images/sitrep.jpg)
 

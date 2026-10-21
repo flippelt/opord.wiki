@@ -83,13 +83,15 @@ O novo dossiê começa por duas perguntas.
 
 ![Segundo passo: as folhas do pacote](images/novo-folhas.jpg)
 
-Para trocar o tipo depois, crie outro dossiê. Assim o pacote não fica com folhas que eram do tipo anterior.
+Nas ordens (OPORD, FRAGO, WARNORD e CONOPS), esse passo também oferece um **modelo de missão**, que é opcional: assalto, defesa, comboio ou reconhecimento. O modelo marca as folhas daquele tipo de missão, e você ainda pode tirar ou pôr outras. Ao criar, o dossiê já vem com um roteiro para você reescrever: assunto, situação, intenção do comandante, execução, logística, ROE e os marcos da linha do tempo. O nome da operação fica vazio, para você preencher. **Nenhum** volta às folhas padrão do tipo.
 
-Os modelos prontos (assalto, defesa, comboio e reconhecimento) estão desligados por enquanto.
+Para trocar o tipo depois, crie outro dossiê. Assim o pacote não fica com folhas que eram do tipo anterior.
 
 ## Geral
 
-É o que vale para o pacote inteiro. Enquanto você está no Geral, o papel mostra todas as folhas em miniatura. O controle **Miniaturas**, em cima, muda o tamanho delas. Clique numa miniatura para editar aquela folha, ou na faixa de classificação para abrir o bloco Classificação.
+É o que vale para o pacote inteiro. Enquanto você está no Geral, o papel mostra todas as folhas em miniatura. Clique numa miniatura para editar aquela folha, ou na faixa de classificação para abrir o bloco Classificação.
+
+O tamanho das miniaturas fica na pílula do canto inferior direito, com **−**, **+** e o slider. O alfinete prende a pílula no topo do papel, para ela acompanhar a rolagem. Clique de novo para soltar. O OPORD lembra da sua escolha.
 
 ### Identidade do clã
 
@@ -220,7 +222,7 @@ Toda folha que assina tem o bloco **Assinatura**: o comunicado, a OPORD 2/2, o S
 **Assinatura** é o que vai em cima da linha:
 
 - Nenhuma, só a linha
-- O nome numa letra cursiva, com oito estilos para escolher. Vazio, usa o nome do signatário
+- O nome numa letra cursiva, com 15 estilos para escolher. Vazio, usa o nome do signatário
 - Uma imagem da sua assinatura. Assine num papel branco, fotografe e recorte. PNG com fundo transparente fica melhor
 
 **Repetir a mesma assinatura em todas as folhas que assinam** vem marcada. Assim, mudar numa folha muda em todas. Desmarque numa folha para ela ter uma assinatura própria, como um SITREP assinado por outra pessoa. Ela começa como cópia da comum. Marque de novo para voltar a usar a comum.
@@ -238,13 +240,15 @@ Cada folha tem os blocos dela. A imagem de cada uma está em [Folhas](Folhas).
 | Escalação | Elemento, vaga, indicativo e o nome de quem joga |
 | SITREP | Origem, destino, período, inimigo, forças amigas, situação própria, pendências e intenção |
 | AAR | DTG, local, baixas e BDA (a avaliação do dano causado). Depois: o que aconteceu, o que manter (o que funcionou), o que melhorar (o que falhou) e as lições |
-| AAR — execução | Entra sozinha quando a linha do tempo tem marcos ou o pacote tem mapas de LZ, PZ ou objetivo. A hora real de cada marco e a situação de cada objetivo |
+| AAR — execução | Entra sozinha quando há marcos na linha do tempo, mapas de LZ, PZ ou objetivo, elementos no ORBAT ou ações. A hora real de cada marco, a situação de cada objetivo, as baixas de cada elemento e as ações para a próxima |
 | ORBAT | Uma linha por elemento: escalão, designação, indicativo, chefe, efetivo e tarefa |
 | HVT | Um cartão por alvo: retrato, nome, alias, CAPTURE / KILL / WANTED, função, nacionalidade, grid, último avistamento, descrição, armamento, associados e orientação. **+ Cartão de HVT** cria outra folha |
 | CASEVAC (9 linhas) | Local do PZ, frequência, precedência dos pacientes, equipamento, tipo, segurança, marcação, nacionalidade e terreno. Cada campo já diz qual é a linha |
 | Anexo de intel | Até quatro placas por folha: imagem, legenda, grid, fonte, DTG e o texto do carimbo daquela placa. A quinta abre outra folha |
 
 **AAR — execução.** A hora real aceita o DTG inteiro (`230204ZSEP26`) ou só a hora (`0204`). A folha calcula a diferença para o planejado (`+4 min`, `no horário`) e pinta o atraso de vermelho. Os objetivos podem estar cumpridos, parciais ou não cumpridos.
+
+Em **Baixas por elemento**, cada linha do ORBAT recebe KIA, WIA e o estado ACE: verde, âmbar ou vermelho. Em **Ações para a próxima**, cada lição vira uma ação de manter ou de melhorar, com um responsável, para quem vai cobrar na próxima noite. **+ Ação** acrescenta outra.
 
 **Carimbo das fotos.** O **Texto do carimbo** no topo do anexo vale para todas as placas que não têm texto próprio. **Carimbo nas fotos** desligado esconde todos.
 
