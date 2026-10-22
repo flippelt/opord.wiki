@@ -216,7 +216,7 @@ Toda folha que assina tem o bloco **Assinatura**: o comunicado, a OPORD 2/2, o S
 **Ao lado da assinatura** pode ser:
 
 - O logo do clã, que é o padrão
-- A insígnia da patente de quem assina, do Exército, da Marinha ou da Força Aérea, do Brasil ou dos EUA
+- A insígnia da patente de quem assina, um pin de gola pelo código OTAN, ou um pin que o seu clã enviou
 - Uma foto do signatário, como o avatar do jogo
 
 **Assinatura** é o que vai em cima da linha:
@@ -227,7 +227,13 @@ Toda folha que assina tem o bloco **Assinatura**: o comunicado, a OPORD 2/2, o S
 
 **Repetir a mesma assinatura em todas as folhas que assinam** vem marcada. Assim, mudar numa folha muda em todas. Desmarque numa folha para ela ter uma assinatura própria, como um SITREP assinado por outra pessoa. Ela começa como cópia da comum. Marque de novo para voltar a usar a comum.
 
-As insígnias vêm do Wikimedia Commons, em domínio público ou com licença Creative Commons. O bloco mostra o autor e a licença da que você escolher, e a lista completa fica em `public/insignia/CREDITS.md`.
+As insígnias seguem o código de patentes da OTAN: praças de OR-1 a OR-9, oficiais técnicos de WO-1 a WO-5, aspirante OF-D e oficiais de OF-1 a OF-10. Por que o código e não o desenho de um país? Porque o código serve para qualquer clã e qualquer jogo. Primeiro você escolhe a **Força**: Exército, Marinha ou Força Aérea. O pin é o mesmo, muda só o nome. O OF-2 é Capitão no Exército e Capitão-Tenente na Marinha, e em inglês sai Captain e Lieutenant, conforme o idioma do papel. Se você ainda não escreveu o posto, ele vem junto com a insígnia.
+
+O desenho é genérico, feito pelo próprio OPORD. As praças levam divisas e os oficiais técnicos uma barra. Os oficiais levam estrelas de quatro pontas, com barra embaixo de major a coronel, e os generais estrelas de cinco.
+
+O seu clã tem as próprias insígnias? Use **Pins do clã**. O botão **+ Enviar** sobe um ou vários de uma vez, e PNG com fundo transparente fica melhor. Os pins ficam guardados no dossiê e no JSON, e servem para todas as assinaturas. Dê um nome a cada um. Ele vira o posto, se o campo estiver vazio.
+
+As listas de insígnias e de letras começam fechadas, mostrando o que está escolhido. Clique no nome para abrir.
 
 ## As outras folhas
 
